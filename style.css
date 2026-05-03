@@ -1,0 +1,89 @@
+ body{
+    margin:0;
+    background-color:#EAF6F6;
+    font-family:Arial, Helvetica, sans-serif;
+    text-align: center;/*centers the entire text present within the body of html */
+}
+#title{
+    margin-top:50px;
+    color:#2F3E46;
+    font-size:32px;
+}
+#flashcard /*box*/{
+    width:400px;/*<div id="flashcard"> is a rect box & width->content area*/ 
+    padding:50px;/*Padding = space between the content and the border*/
+    border:2px solid #D6D9E0;
+    box-sizing: border-box;/**/
+    margin:auto;/*centers the flashcardbox & in general margin applies to all drns*/
+    background-color:#FDF6E3 ;
+    border-radius:10px;
+    box-shadow: 5px 5px 10px gray;
+    transition:transform 0.2s ease,box-shadow 0.2s ease;
+}
+#flashcard:hover{
+   transform: translateY(-3px)
+}
+#question{
+    font-size:24px;
+    color:#1F2933;
+    margin-bottom:20px;
+}
+#answer{
+    font-size:18px;
+    color:#374151;
+    margin-bottom:20px;
+}
+button{
+    padding:10px 20px;/*top,bottom left,ryt*//*top left,ryt bottom*/
+    margin:10px;
+    font-size:16px;
+    border-radius:5px;
+    border:none;
+    cursor:pointer;
+    color:#FFFFFF;
+    transition:background-color 0.3s ease,transform 0.1s ease;
+}
+.nav-buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+button:active{
+    transform:translateY(2px);
+}
+#showbtn{
+    background-color:#3B82F6;
+    transition: background-color 0.3s ease
+}
+#showbtn:hover{
+    background-color:#2563EB;
+}
+#prebtn{
+    background-color:#6B7280;
+    transition: background-color 0.3s ease
+}
+#prebtn:hover{
+    background-color:#4B5563;
+}
+#nextbtn{
+    background-color:#22C55E;
+    transition: background-color 0.3s ease;
+}
+#nextbtn:hover{
+    background-color:#16A34A;
+}
+#deletebtn{
+    background-color:rgb(240, 85, 85);
+}
+#deletebtn:hover{
+    background-color: rgb(231, 55, 55);
+    transition: background-color 0.3s ease;
+}
+#savebtn{
+    background-color:#22C55E;   /* green */
+    margin-top:10px;
+}
+
+#savebtn:hover{
+    background-color:#16A34A;   /* darker green when hover */
+}

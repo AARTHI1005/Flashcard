@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       <title>
+        Flashcard Quiz App
+       </title>
+       <meta charset="UTF-8">
+       <link rel="icon" type="image/png" href="FlashcardApp.jpg">
+       <meta name="viewport"content="width=device-width,initial-scale=1.0">
+       <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1 id="title">
+            Flashcard Quiz App
+        </h1>
+        <div id="flashcard">
+            <h2 id="question">What is html?</h2><!--1.h1,h2,h3,h4 are bold automatically,2.heaadinds,para,lists(text content elements) only have default margin-->
+            <p id="answer">
+                HTML is used to create webpages.
+            </p>
+            <button id="showbtn">Show answer</button>
+            <div class="nav-buttons">
+                <button id="prebtn">Previous</button>
+                <button id="nextbtn">Next</button>
+                <button id="deletebtn">Delete</button>
+            </div>
+            <div id="addcard">
+                <button>Add New Flashcard</button>
+                <input type="text" id="newquestion" placeholder="Enter Question">
+                <br><br>
+                <input type="text" id="newanswer" placeholder="Enter Answer">
+                <button id="savebtn">Save Flashcard</button>
+            </div>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
